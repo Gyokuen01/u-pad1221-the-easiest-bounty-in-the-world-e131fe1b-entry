@@ -1,4 +1,6 @@
-<!-- TODO(parent): add the 3 live make.fun badges (bounty, rank, reward) here — the badge-template lookup hit a system safety check during the build; see the builder report. -->
+[![make.fun](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
+[![rank](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/Gyokuen01/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b-entry/rank.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
+[![reward](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/Gyokuen01/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b-entry/reward.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
 
 # The Easiest Bounty in the World — one word
 
